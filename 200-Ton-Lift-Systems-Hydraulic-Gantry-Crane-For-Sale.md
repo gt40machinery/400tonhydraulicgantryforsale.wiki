@@ -1,5 +1,5 @@
-<div><strong>[200 Ton Lift Systems Hydraulic Gantry Crane For Sale](http://wp.me/p6NdBQ-1ya)</strong></div>
-<ul>
+[200 Ton Lift Systems Hydraulic Gantry Crane For Sale](http://wp.me/p6NdBQ-1ya)
+
 	<li>Model: 42A</li>
 	<li>Capacity: 200 Tons</li>
 	<li>Towers: 4-Point Lift System</li>
