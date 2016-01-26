@@ -1,13 +1,13 @@
 [200 Ton Lift Systems Hydraulic Gantry Crane For Sale](http://wp.me/p6NdBQ-1ya)
 
-	<li>Model: 42A</li>
-	<li>Capacity: 200 Tons</li>
-	<li>Towers: 4-Point Lift System</li>
-	<li>Total Extended Height: 21' 8"</li>
-	<li>Retracted Height: 9' 8.5"</li>
-	<li>Base: 66" x 36"</li>
-	<li>Weight: 2,700lbs. per Tower</li>
-	<li>Includes: Lifting beams, runway, hoses, power unit.</li>
+	Model: 42A
+	Capacity: 200 Tons
+	Towers: 4-Point Lift System
+	Total Extended Height: 21' 8"
+	Retracted Height: 9' 8.5"
+	Base: 66" x 36"
+	Weight: 2,700lbs. per Tower
+	Includes: Lifting beams, runway, hoses, power unit.
 </ul>
 <a style="background: none repeat scroll 0% 0% #0a0cff; color: #ffffff; text-decoration: none; font-family: Helvetica,Arial,sans-serif; font-weight: bold; font-size: 16px; line-height: 20px; padding: 10px; display: inline-block; max-width: 300px; border-radius: 5px; text-shadow: 0px -1px 1px rgba(0, 0, 0, 0.25); box-shadow: 0px 4px 3px rgba(255, 255, 255, 0.5) inset, 0px 4px 3px rgba(0, 0, 0, 0.5);" href="https://my.leadpages.net/leadbox/1444e9e73f72a2%3A165a8aa83b46dc/5648554290839552/" target="_blank">I'm a Rigger - Keep me up to date on available equipment!</a><script src="//my.leadpages.net/leadbox-827.js" type="text/javascript" data-leadbox="1444e9e73f72a2:165a8aa83b46dc" data-url="https://my.leadpages.net/leadbox/1444e9e73f72a2%3A165a8aa83b46dc/5648554290839552/" data-config="%7B%7D"></script>
 
